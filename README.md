@@ -1,10 +1,13 @@
-## Howdy! 👋
+# Howdy, I'm Roy 👋
 
-I'm Roy, a software engineer with years of experience in client-side software development.
+I'm Roy, a software engineer who enjoys building things
+that live beyond the screen.
 
-I ❤ open source and enjoy exploring new technologies. I'm currently learning and building with Go, while actively contributing to open-source projects.
+I build at the intersection of **software, hardware, edge AI,
+and product design**, with a particular interest in creating
+small, intelligent consumer devices.
 
-If you're interested in Go, client-side development, or open source, feel free to connect with me and chat! 😊
+I ❤️ open source and enjoy turning ideas into working prototypes.
 
 <p align="center">
   <img
@@ -14,8 +17,9 @@ If you're interested in Go, client-side development, or open source, feel free t
   />
 </p>
 
-## 🚀 Currently
+## 🔨 Currently Building
 
-- Learning and building with Go & Python
-- Exploring cloud-native technologies
+- Prototyping intelligent consumer devices
+- Building with Go, Python, C++ & TypeScript
+- Exploring embedded systems, edge AI, and computer vision
 - Contributing to open-source projects
