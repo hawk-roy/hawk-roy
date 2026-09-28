@@ -1,6 +1,6 @@
-# Howdy, I'm Roy 👋
+# Hi there, I'm Royuni 👋
 
-I'm Roy, a software engineer who enjoys building things
+A software engineer who enjoys building things
 that live beyond the screen.
 
 I build at the intersection of **software, hardware, edge AI,
