@@ -11,7 +11,7 @@ I ❤️ open source and enjoy turning ideas into working prototypes.
 
 <p align="center">
   <img
-    src="./assets/header_fourth.png"
+    src="./assets/grow.png"
     alt="Make it exist first. Make it good later."
     width="100%"
   />
