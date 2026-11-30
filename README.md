@@ -23,3 +23,6 @@ I ❤️ open source and enjoy turning ideas into working prototypes.
 - Building with Go, Python, C++ & TypeScript
 - Exploring embedded systems, edge AI, and computer vision
 - Contributing to open-source projects
+
+
+Interested in the Pet Tracker hardware or full-stack building guide?  Reach out via email or DM me on X.
